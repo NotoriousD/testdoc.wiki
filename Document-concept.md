@@ -41,3 +41,26 @@ Each function of the system will in the future have a set of related attributes 
 |High|The implementation of the function implies the use of a new unverified technology, or implies the inclusion of conditions that complicate its operation. Also, a high level of risk is typical for tasks with insufficient input information.|
 |Medium|The implementation of the function may be difficult due to insufficient input data or complexity or novelty of the approaches used.|
 |Low|The implementation of the function requires the use of proven technologies and has enough information for accurate planned implementation.|
+
+### system functions
+
+All the system functions that are part of the Web App to develop Clew-shop listed are below.
+
+|Function|Description|Importance|Complexity|Risk|Date|
+|-----|--------|----|-----|----|----|
+|Product list|Provide the user with a complete list of products.|Critical|low|Medium|15.05.2017|
+|Add product|Give the administrator the ability to add product.|Critical|Medium|Medium|18.05.2017|
+|Edit Product|Give the administrator the ability to edit product.|Major|Low|Medium|18.05.2017|
+|Page About us|Сreate a page to display information about us.|Major|low|low|18.05.2017|
+|Page News|create a page for display news.|Major|low|low|18.05.2017|
+|Page Contacts|create a form for writing wishes to the administrator.|Major|Medium|Medium|19.05.2017|
+|Page Cart|Сreate a page to display all selected products.|Critical|Medium|Medium|20.05.2017|
+|Page Checkout|Сreate a form for entering information about the user.|Critical|Medium|low|21.05.2017|
+|Page about order|Create a page for displaying information about a successful order.|Major|low|low|21.05.2017|
+
+# Products List
+
+
+
+
+
