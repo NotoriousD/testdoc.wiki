@@ -61,6 +61,41 @@ All the system functions that are part of the Web App to develop Clew-shop liste
 
 # Products List
 
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/catalog.png)
+
+This page should contain :
+
+* Grid products
+* Sorting
+  * All
+  * socks
+  * Accessory
+  * news
+
+# Page Add pruduct
+
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/add.png)
+
+This page should contain :
+
+* "Name" field
+* Description field
+* Short description field 
+* Field Price
+* Field selected delivery
+* Upload Image field
+
+# Edit product page
+
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/edit.png)
+
+This page contains the same fields as on the Add Product page.
+
+# Page About us
+
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/edit.png)
+
+
 
 
 
