@@ -91,9 +91,18 @@ This page should contain :
 
 This page contains the same fields as on the Add Product page.
 
-# Page About us
+# Page Contacts
 
-![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/edit.png)
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/contacts.png)
+
+This form should contain 3 field:
+
+* Name field.
+* E-mail field. E-mail input. Must match the mask of e-mail.
+* Textarea field.
+
+# Page
+
 
 
 
