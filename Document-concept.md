@@ -1,0 +1,43 @@
+# Introducing
+
+This document highlights a set of top-level requirements for extending the CoursesProject system and optimizing it.
+
+## Purpose
+
+This document is intended to determine the basic requirements for the project at the level of the user and the customer. The document-concept does not cover the technical details of the implementation and coding of the system's functions.
+
+# User environment
+
+The Web App as a whole and the functions to be added imply that the user uses the program daily and has a stable connection to the Internet.
+
+# Project overview
+
+## Capabilities of the system and their attributes
+
+### Attributes of system functions
+
+Each function of the system will in the future have a set of related attributes that determine the importance, complexity and level of risk for this function.
+
+**Importance**. The attribute shows how important this function is for the product in terms of users and marketing, as well as other considerations regarding the success or convenience of the product
+
+|Levels of importance|Description|
+|------------|-------------------|
+|Critical|Critical functions determine the success or failure of a project on the market, or the satisfaction of key user needs. Critical functions should be implemented first of all in the nearest version of the project.|
+|Major|Important functions can affect the success of the product on the market, and are important from the perspective of the user. Such functions are implemented with high priority as early as possible.|
+|Minor|Desired functions allow you to get a higher level of convenience when working with the software or make it more functional, attractive. Such functions are developed in the last place and can be excluded from the development at the request of the customer.|
+
+**Complexity**. The attribute determines how complex the function is in terms of its implementation.
+
+|Levels of complexity|Description|
+|------------|-------------------|
+|High|The implementation of the function requires the use of complex or labor-intensive technologies, which implies the development of complex algorithms.|
+|Medium|Implementation requires the use of medium complexity or complexity.|
+|Low|The implementation of the function does not require the use of complex and time-consuming technologies and algorithms.|
+
+**Level of risk**. The attribute determines whether the implementation of this function in the future will or can meet the planned indicators. The level of risk varies depending on whether there is experience in developing such functions, taking into account the features of the application being developed, and how much delays or complications of development are likely due to technological and other factors.
+
+|Levels of risk|Description|
+|------------|-------------------|
+|High|The implementation of the function implies the use of a new unverified technology, or implies the inclusion of conditions that complicate its operation. Also, a high level of risk is typical for tasks with insufficient input information.|
+|Medium|The implementation of the function may be difficult due to insufficient input data or complexity or novelty of the approaches used.|
+|Low|The implementation of the function requires the use of proven technologies and has enough information for accurate planned implementation.|
