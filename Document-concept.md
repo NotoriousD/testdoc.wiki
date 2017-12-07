@@ -49,6 +49,7 @@ All the system functions that are part of the Web App to develop Clew-shop liste
 |Function|Description|Importance|Complexity|Risk|Date|
 |-----|--------|----|-----|----|----|
 |Product list|Provide the user with a complete list of products.|Critical|low|Medium|15.05.2017|
+|Page One product|Create a page for one product.|Critical|Medium|low|16.05.2017|
 |Add product|Give the administrator the ability to add product.|Critical|Medium|Medium|18.05.2017|
 |Edit Product|Give the administrator the ability to edit product.|Major|Low|Medium|18.05.2017|
 |Page About us|Сreate a page to display information about us.|Major|low|low|18.05.2017|
@@ -59,6 +60,8 @@ All the system functions that are part of the Web App to develop Clew-shop liste
 |Page about order|Create a page for displaying information about a successful order.|Major|low|low|21.05.2017|
 
 # Products List
+
+
 
 
 
