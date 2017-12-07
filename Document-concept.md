@@ -101,7 +101,68 @@ This form should contain 3 field:
 * E-mail field. E-mail input. Must match the mask of e-mail.
 * Textarea field.
 
-# Page
+# Page Cart
+
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/cart.png)
+
+The Cart Page should contain 6 columns:
+
+* Delete button
+* Thumbnails
+* Name
+* Price
+* Quantity(The quantity may changes.)
+* Total price
+* Refresh cart button
+* Go to design button
+
+# Page Checkout
+
+![Иллюстрация к проекту](https://github.com/NotoriousD/testdoc/raw/master/checkout.png)
+
+Checkout form should contain 10 fields:
+
+**This fields are required.**
+
+* Name field. Name input. Must have at least 4 characters.
+* Surname field. Surname input. Must have at least 4 characters.
+* E-mail field. E-mail input. Must match the mask of e-mail.
+* Phone field. Phone input. Must have at least 10 charecters.
+* Select Country.
+* Select Region.
+* Select City.
+* Select Stock.
+
+**This fiels are not required**
+
+* Additional Information field.
+* Wishes.
+
+# Tasks of the project 
+## Correcting existing errors
+
+It is necessary to correct errors in the system that existed before version 1.1. The description of the errors is in the document error-descr.pdf.
+
+## Add the following components
+
+* Add shipping method:
+  * Nova Poshta
+  * Ukr Poshta
+* Add pay method
+  * cashless payments
+  * LiqPay
+  * Payment on delivery
+
+# Other requirments
+
+## Perfomance requirments
+
+Changes in the system and modules should not reduce the performance and speed of the existing system.
+
+## Installation and deployment requirements
+
+The company-developer provides the installation files of the program at the request of the customer. All changes on the server side are to be deployed by the developer.
+
 
 
 
