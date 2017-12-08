@@ -1,4 +1,4 @@
-1. [Introducing](https://github.com/NotoriousD/testdoc/wiki/Document-concept#introducing)
+1. [Introduction](https://github.com/NotoriousD/testdoc/wiki/Document-concept#introduction)
 2. [User environment](https://github.com/NotoriousD/testdoc/wiki/Document-concept#user-environment)
 3. [Project overview](https://github.com/NotoriousD/testdoc/wiki/Document-concept#project-overview)
 4. [Product List](https://github.com/NotoriousD/testdoc/wiki/Document-concept#products-list)
@@ -13,7 +13,7 @@
 
 
 
-# Introducing
+# Introduction
 
 This document highlights a set of top-level requirements for extending the CoursesProject system and optimizing it.
 
