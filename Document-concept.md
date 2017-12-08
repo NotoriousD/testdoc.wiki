@@ -1,8 +1,14 @@
 1. [Introducing](https://github.com/NotoriousD/testdoc/wiki/Document-concept#introducing)
-  * Purpose
 2. [User environment](https://github.com/NotoriousD/testdoc/wiki/Document-concept#user-environment)
 3. [Project overview](https://github.com/NotoriousD/testdoc/wiki/Document-concept#project-overview)
-
+4. [Product List](https://github.com/NotoriousD/testdoc/wiki/Document-concept#products-list)
+5. [Page Add list](https://github.com/NotoriousD/testdoc/wiki/Document-concept#page-add-pruduct)
+6. [Page Edit list](https://github.com/NotoriousD/testdoc/wiki/Document-concept#edit-product-page)
+7. [Page Contacts](https://github.com/NotoriousD/testdoc/wiki/Document-concept#page-contacts)
+8. [Page Cart](https://github.com/NotoriousD/testdoc/wiki/Document-concept#page-cart)
+9. [Page Checkout](https://github.com/NotoriousD/testdoc/wiki/Document-concept#page-checkout)
+10. [Tast of the projects](https://github.com/NotoriousD/testdoc/wiki/Document-concept#tasks-of-the-project)
+11. [Other requierments](https://github.com/NotoriousD/testdoc/wiki/Document-concept#other-requirments)
 
 
 
